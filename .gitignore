@@ -1,0 +1,11 @@
+results/
+checkpoints/
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv*/
+*.egg-info/
+data/electricity.csv
+.claude/
